@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/brand-motion.gif" width="100%" alt="Azizbek Asqarov — AsiaCamp Code, Data Scientist and AI Engineer" />
+  <img src="assets/brand-v5.gif" width="100%" alt="Azizbek Asqarov — AsiaCamp Code, Data Scientist and AI Engineer" />
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1000&color=CDA45E&center=true&vCenter=true&width=600&lines=Data+Science+%26+Artificial+Intelligence;Machine+Learning+%26+Computer+Vision;Turning+Data+into+Intelligent+Solutions" alt="Data Science and AI" />
 
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-155579?style=for-the-badge&logo=linkedin&logoColor=CDA45E)](https://www.linkedin.com/in/asqarov1103) [![Telegram](https://img.shields.io/badge/Telegram-155579?style=for-the-badge&logo=telegram&logoColor=CDA45E)](https://t.me/asqarov1103) [![Email](https://img.shields.io/badge/Email-155579?style=for-the-badge&logo=gmail&logoColor=CDA45E)](mailto:asqarovazizbek555@gmail.com)
@@ -17,9 +17,9 @@
 - Focus / Yo‘nalish: Data Science, Machine Learning, Computer Vision
 - Location / Manzil: Uzbekistan
 
-## 02 / AI Research Lab · Sun’iy intellekt laboratoriyasi
+## 02 / Neural Architecture · Neyron tarmoq
 
-<img src="assets/neural-network.svg" width="100%" alt="Illustrative animated neural network" />
+<img src="assets/neural-v5.gif" width="100%" alt="Illustrative animated neural network" />
 
 *Conceptual architecture / Namunaviy neyron tarmoq.*
 
@@ -33,23 +33,19 @@
 
 ## 04 / Data Science Pipeline · Ish jarayoni
 
-```mermaid
-flowchart LR
- A[Data collection] --> B[Preprocessing]
- B --> C[EDA]
- C --> D[Model training]
- D --> E[Evaluation]
- E --> F[Deployment]
-```
+<img src="assets/pipeline-v5.gif" width="100%" alt="Animated six-stage data science pipeline" />
 
 SQL / APIs → Pandas / NumPy → Matplotlib / Seaborn → ML → Evaluation → FastAPI / ONNX / Docker
 
 ## 05 / Featured Projects · Asosiy loyihalar
 
-| Project | Overview / Tavsif | Focus |
-| --- | --- | --- |
-| [AgroYordam](https://github.com/Aziimuslim/agroyordam) | AI-powered plant disease detection / Ekin kasalliklarini AI yordamida aniqlash | Computer Vision, FastAPI, Flutter |
-| [TrafficAI](https://github.com/Aziimuslim/TrafficAI) | Traffic prediction and route optimization / Tirbandlik prognozi va optimal marshrut | Python, ML, Algorithms |
+[![AgroYordam project illustration](assets/agro-v5.png)](https://github.com/Aziimuslim/agroyordam)
+
+AI-powered plant disease detection / Ekin kasalliklarini AI yordamida aniqlash.
+
+[![TrafficAI project illustration](assets/traffic-v5.png)](https://github.com/Aziimuslim/TrafficAI)
+
+Traffic prediction and route optimization / Tirbandlik prognozi va optimal marshrut.
 
 ## 06 / Scientific Visualization · Ilmiy grafiklar
 
