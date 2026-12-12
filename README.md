@@ -7,6 +7,8 @@
 
 ## 01 / About Me · Men haqimda
 
+<img src="assets/about-v9.png" width="100%" alt="Azizbek Asqarov — About Me" />
+
 **AsiaCamp Code** — my personal brand / mening shaxsiy brendim.
 
 **EN:** I'm Azizbek Asqarov, focused on Data Science, Artificial Intelligence and Machine Learning. I build intelligent applications and explore how data can solve real-world problems.
@@ -61,12 +63,13 @@ Synthetic objective function, not measured model performance / Namunaviy matemat
 
 ## 07 / GitHub Analytics · Statistika
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Aziimuslim&show_icons=true&bg_color=071825&text_color=F5EAD4&border_color=155579&title_color=CDA45E&icon_color=009EAD&hide_border=false" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aziimuslim&layout=compact&bg_color=071825&text_color=F5EAD4&border_color=155579&title_color=CDA45E&hide_border=false" alt="Top languages" />
-</div>
+<img src="assets/analytics-v9.svg" width="100%" alt="GitHub API analytics" />
+
+Updated every 6 hours via GitHub Actions. Languages: public non-fork repositories, by bytes.
 
 ## 08 / Contribution Activity · Faollik
+
+<img src="assets/activity-v9.svg" width="100%" alt="GitHub contribution calendar and activity metrics" />
 
 <!-- Enable the included workflow and run it once to generate the snake. -->
 <picture>
