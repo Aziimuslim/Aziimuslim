@@ -25,11 +25,7 @@
 
 ## 03 / AI Instruments · Texnologiyalar
 
-<table align="center">
-<tr><td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="80" height="80" alt="Python" /><br/><b>Python</b></td><td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="80" height="80" alt="NumPy" /><br/><b>NumPy</b></td><td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="80" height="80" alt="Pandas" /><br/><b>Pandas</b></td><td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" width="80" height="80" alt="Matplotlib" /><br/><b>Matplotlib</b></td></tr>
-<tr><td align="center" width="150"><img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" width="80" height="80" alt="Seaborn" /><br/><b>Seaborn</b></td><td align="center" width="150"><img src="https://cdn.simpleicons.org/onnx/8DDDE0" width="80" height="80" alt="ONNX" /><br/><b>ONNX</b></td><td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" width="80" height="80" alt="FastAPI" /><br/><b>FastAPI</b></td><td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" width="80" height="80" alt="Flutter" /><br/><b>Flutter</b></td></tr>
-<tr><td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="80" height="80" alt="MySQL" /><br/><b>MySQL</b></td><td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="80" height="80" alt="PostgreSQL" /><br/><b>PostgreSQL</b></td><td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="80" height="80" alt="Docker" /><br/><b>Docker</b></td><td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="80" height="80" alt="Git" /><br/><b>Git</b></td></tr>
-</table>
+<img src="assets/tech-v7.png" width="100%" alt="Python, NumPy, Pandas, Matplotlib, Seaborn, ONNX, FastAPI, Flutter, MySQL, PostgreSQL, Docker, Git — 3D technology gallery" />
 
 ## 04 / Data Science Pipeline · Ish jarayoni
 
@@ -39,13 +35,17 @@ SQL / APIs → Pandas / NumPy → Matplotlib / Seaborn → ML → Evaluation →
 
 ## 05 / Featured Projects · Asosiy loyihalar
 
-[![AgroYordam project illustration](assets/agro-v5.png)](https://github.com/Aziimuslim/agroyordam)
+[![AgroYordam project illustration](assets/agro-v7.png)](https://github.com/Aziimuslim/agroyordam)
+
+Concept illustration / Namunaviy tasvir.
 
 AI-powered plant disease detection / Ekin kasalliklarini AI yordamida aniqlash.
 
 [Live Demo](https://agroyordam.duckdns.org/home) · [Source Code](https://github.com/Aziimuslim/agroyordam)
 
-[![TrafficAI project illustration](assets/traffic-v5.png)](https://github.com/Aziimuslim/TrafficAI)
+[![TrafficAI project illustration](assets/traffic-v7.png)](https://github.com/Aziimuslim/TrafficAI)
+
+Concept illustration / Namunaviy tasvir.
 
 Traffic prediction and route optimization / Tirbandlik prognozi va optimal marshrut.
 
