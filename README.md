@@ -1,8 +1,8 @@
 <div align="center">
-  <img src="assets/brand-v6.gif" width="100%" alt="Azizbek Asqarov — AsiaCamp Code, Data Scientist and AI Engineer" />
+  <img src="assets/brand-v8.png" width="100%" alt="Azizbek Asqarov — AsiaCamp Code, Data Scientist and AI Engineer" />
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1000&color=CDA45E&center=true&vCenter=true&width=600&lines=Data+Science+%26+Artificial+Intelligence;Machine+Learning+%26+Computer+Vision;Turning+Data+into+Intelligent+Solutions" alt="Data Science and AI" />
 
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-155579?style=for-the-badge&logo=linkedin&logoColor=CDA45E)](https://www.linkedin.com/in/asqarov1103) [![Telegram](https://img.shields.io/badge/Telegram-155579?style=for-the-badge&logo=telegram&logoColor=CDA45E)](https://t.me/asqarov1103) [![Email](https://img.shields.io/badge/Email-155579?style=for-the-badge&logo=gmail&logoColor=CDA45E)](mailto:asqarovazizbek555@gmail.com)
+  <a href="https://www.linkedin.com/in/asqarov1103"><img src="assets/linkedin-v8.png" width="150" alt="LinkedIn" /></a> <a href="https://t.me/asqarov1103"><img src="assets/telegram-v8.png" width="150" alt="Telegram" /></a> <a href="mailto:asqarovazizbek555@gmail.com"><img src="assets/email-v8.png" width="150" alt="Email" /></a>
 </div>
 
 ## 01 / About Me · Men haqimda
@@ -19,9 +19,9 @@
 
 ## 02 / Neural Architecture · Neyron tarmoq
 
-<img src="assets/neural-v6.gif" width="100%" alt="Illustrative animated neural network" />
+<img src="assets/neural-v8.gif" width="100%" alt="Illustrative animated neural network" />
 
-*Conceptual architecture / Namunaviy neyron tarmoq.*
+*Illustrative signal animation, not live model inference / Namunaviy signal animatsiyasi, haqiqiy model hisoblash jarayoni emas.*
 
 ## 03 / AI Instruments · Texnologiyalar
 
@@ -76,7 +76,7 @@ Synthetic objective function, not measured model performance / Namunaviy matemat
 
 <div align="center">
 
-<img src="assets/footer-v6.png" width="100%" alt="AsiaCamp Code — Knowledge, Technology, Future" />
+<img src="assets/footer-v8.png" width="100%" alt="AsiaCamp Code — Knowledge, Technology, Future" />
 
 **Bilim · Texnologiya · Kelajak**
 
