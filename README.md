@@ -1,7 +1,5 @@
 <div align="center">
-  <img src="assets/brand-motion.gif" width="100%" alt="AsiaCamp Code animated brand" />
-  <h1>AZIZBEK ASQAROV</h1>
-  <h3>Data Scientist &amp; AI Engineer</h3>
+  <img src="assets/brand-motion.gif" width="100%" alt="Azizbek Asqarov — AsiaCamp Code, Data Scientist and AI Engineer" />
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1000&color=CDA45E&center=true&vCenter=true&width=600&lines=Data+Science+%26+Artificial+Intelligence;Machine+Learning+%26+Computer+Vision;Turning+Data+into+Intelligent+Solutions" alt="Data Science and AI" />
 
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-155579?style=for-the-badge&logo=linkedin&logoColor=CDA45E)](https://www.linkedin.com/in/asqarov1103) [![Telegram](https://img.shields.io/badge/Telegram-155579?style=for-the-badge&logo=telegram&logoColor=CDA45E)](https://t.me/asqarov1103) [![Email](https://img.shields.io/badge/Email-155579?style=for-the-badge&logo=gmail&logoColor=CDA45E)](mailto:asqarovazizbek555@gmail.com)
@@ -28,9 +26,9 @@
 ## 03 / AI Instruments · Texnologiyalar
 
 <table align="center">
-<tr><td align="center" width="120"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="58" height="58" alt="Python" /><br/><b>Python</b></td><td align="center" width="120"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="58" height="58" alt="NumPy" /><br/><b>NumPy</b></td><td align="center" width="120"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="58" height="58" alt="Pandas" /><br/><b>Pandas</b></td><td align="center" width="120"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" width="58" height="58" alt="Matplotlib" /><br/><b>Matplotlib</b></td><td align="center" width="120"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/onnx/onnx-original.svg" width="58" height="58" alt="ONNX" /><br/><b>ONNX</b></td></tr>
-<tr><td align="center" width="120"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" width="58" height="58" alt="FastAPI" /><br/><b>FastAPI</b></td><td align="center" width="120"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" width="58" height="58" alt="Flutter" /><br/><b>Flutter</b></td><td align="center" width="120"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="58" height="58" alt="MySQL" /><br/><b>MySQL</b></td><td align="center" width="120"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="58" height="58" alt="PostgreSQL" /><br/><b>PostgreSQL</b></td><td align="center" width="120"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="58" height="58" alt="Docker" /><br/><b>Docker</b></td></tr>
-<tr><td align="center" width="120"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="58" height="58" alt="Git" /><br/><b>Git</b></td><td align="center"><b>Seaborn</b></td></tr>
+<tr><td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="64" height="64" alt="Python" /><br/><b>Python</b></td><td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="64" height="64" alt="NumPy" /><br/><b>NumPy</b></td><td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="64" height="64" alt="Pandas" /><br/><b>Pandas</b></td><td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" width="64" height="64" alt="Matplotlib" /><br/><b>Matplotlib</b></td></tr>
+<tr><td align="center" width="150"><img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" width="64" height="64" alt="Seaborn" /><br/><b>Seaborn</b></td><td align="center" width="150"><img src="https://cdn.simpleicons.org/onnx/8DDDE0" width="64" height="64" alt="ONNX" /><br/><b>ONNX</b></td><td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" width="64" height="64" alt="FastAPI" /><br/><b>FastAPI</b></td><td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" width="64" height="64" alt="Flutter" /><br/><b>Flutter</b></td></tr>
+<tr><td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="64" height="64" alt="MySQL" /><br/><b>MySQL</b></td><td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="64" height="64" alt="PostgreSQL" /><br/><b>PostgreSQL</b></td><td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="64" height="64" alt="Docker" /><br/><b>Docker</b></td><td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="64" height="64" alt="Git" /><br/><b>Git</b></td></tr>
 </table>
 
 ## 04 / Data Science Pipeline · Ish jarayoni
@@ -55,11 +53,9 @@ SQL / APIs → Pandas / NumPy → Matplotlib / Seaborn → ML → Evaluation →
 
 ## 06 / Scientific Visualization · Ilmiy grafiklar
 
-[<img src="assets/loss-landscape.png" width="100%" alt="Interactive optimization landscape preview" />](https://aziimuslim.github.io/Aziimuslim/)
+<img src="assets/optimization-motion.gif" width="100%" alt="Automatically rotating 3D optimization landscape" />
 
-**[Open interactive 3D lab · Interaktiv 3D laboratoriya](https://aziimuslim.github.io/Aziimuslim/)**
-
-Rotate, zoom, pan and inspect values / Aylantiring, yaqinlashtiring va qiymatlarni tekshiring.
+Automatic 360° rotation / Avtomatik 360° aylanish.
 
 Synthetic objective function, not measured model performance / Namunaviy matematik funksiya, haqiqiy model natijasi emas.
 
