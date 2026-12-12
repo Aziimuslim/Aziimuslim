@@ -29,7 +29,7 @@ jobs:
           git config user.email 41898282+github-actions[bot]@users.noreply.github.com
           if [ -d docs/media ]; then
             cp assets/analytics-v9.svg assets/activity-v9.svg docs/media/
-            git add docs/media/analytics-v9.svg docs/media/activity-v9.svg
+            git add docs/media/analytics-v9.svg docs/media/activity-v9.svg docs/media/periods.json
           fi
           git add assets/analytics-v9.svg assets/activity-v9.svg
           git diff --cached --quiet && exit 0

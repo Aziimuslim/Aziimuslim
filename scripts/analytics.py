@@ -52,5 +52,10 @@ def main():
     for r in repos:
         if r['fork']:continue
         for k,v in api(r['languages_url']).items():languages[k]=languages.get(k,0)+v
+    days=[d for w in user['contributionsCollection']['contributionCalendar']['weeks'] for d in w['contributionDays']]
+    def recent(n):
+        return sum(d['contributionCount'] for d in days if now.date()-datetime.timedelta(days=n-1)<=datetime.date.fromisoformat(d['date'])<=now.date())
+    Path('docs/media').mkdir(parents=True,exist_ok=True)
+    Path('docs/media/periods.json').write_text(json.dumps({'last7':recent(7),'last30':recent(30),'updated':now.strftime('%Y-%m-%d %H:%M')}))
     a,b=render(user,repos,languages,now.strftime('%Y-%m-%d %H:%M'));Path('assets').mkdir(exist_ok=True);Path('assets/analytics-v9.svg').write_text(a);Path('assets/activity-v9.svg').write_text(b)
 if __name__=='__main__':main()
