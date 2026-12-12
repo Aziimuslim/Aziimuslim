@@ -57,8 +57,9 @@ SQL / APIs → Pandas / NumPy → Matplotlib / Seaborn → ML → Evaluation →
 
 ## 06 / Scientific Visualization · Ilmiy grafiklar
 
-<img src="assets/data-lab.svg" width="100%" alt="Synthetic clusters and correlation heatmap" />
-<img src="assets/loss-landscape.svg" width="100%" alt="Illustrative optimization landscape" />
+<img src="assets/data-lab.png" width="100%" alt="Synthetic 3D clusters and correlation matrix" />
+<img src="assets/loss-landscape.png" width="100%" alt="Illustrative optimization landscape" />
+<img src="assets/gradient-descent.gif" width="100%" alt="Illustrative gradient descent animation" />
 
 **EN:** Reproducible demonstrations generated with Python, NumPy and Matplotlib. Synthetic data and an illustrative mathematical loss function; not measured project performance.
 
