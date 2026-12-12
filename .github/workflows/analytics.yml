@@ -13,6 +13,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   analytics:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -26,6 +27,10 @@ jobs:
       - run: |
           git config user.name github-actions[bot]
           git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          if [ -d docs/media ]; then
+            cp assets/analytics-v9.svg assets/activity-v9.svg docs/media/
+            git add docs/media/analytics-v9.svg docs/media/activity-v9.svg
+          fi
           git add assets/analytics-v9.svg assets/activity-v9.svg
           git diff --cached --quiet && exit 0
           git commit -m 'Refresh GitHub analytics'

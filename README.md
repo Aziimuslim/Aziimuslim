@@ -5,6 +5,8 @@
   <a href="https://www.linkedin.com/in/asqarov1103"><img src="assets/linkedin-v8.png" width="150" alt="LinkedIn" /></a> <a href="https://t.me/asqarov1103"><img src="assets/telegram-v8.png" width="150" alt="Telegram" /></a> <a href="mailto:asqarovazizbek555@gmail.com"><img src="assets/email-v8.png" width="150" alt="Email" /></a>
 </div>
 
+[Open portfolio / Portfolio sayti](https://aziimuslim.github.io/Aziimuslim/)
+
 ## 01 / About Me · Men haqimda
 
 <img src="assets/about-v9.png" width="100%" alt="Azizbek Asqarov — About Me" />
@@ -57,7 +59,7 @@ Traffic prediction and route optimization / Tirbandlik prognozi va optimal marsh
 
 Automatic 360° rotation / Avtomatik 360° aylanish.
 
-[Open interactive 3D lab · Interaktiv 3D laboratoriya](https://aziimuslim.github.io/Aziimuslim/) — rotate, zoom and inspect values.
+[Open interactive 3D lab · Interaktiv 3D laboratoriya](https://aziimuslim.github.io/Aziimuslim/lab.html) — rotate, zoom and inspect values.
 
 Synthetic objective function, not measured model performance / Namunaviy matematik funksiya, haqiqiy model natijasi emas.
 
