@@ -1,7 +1,7 @@
 <div align="center">
-  <img src="assets/asiacamp-logo.png" width="145" alt="AsiaCamp Code logo" />
-  <br />
-  <img src="assets/banner.svg" width="100%" alt="Azizbek Asqarov — Data Scientist and AI Engineer" />
+  <img src="assets/brand-motion.gif" width="100%" alt="AsiaCamp Code animated brand" />
+  <h1>AZIZBEK ASQAROV</h1>
+  <h3>Data Scientist &amp; AI Engineer</h3>
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1000&color=CDA45E&center=true&vCenter=true&width=600&lines=Data+Science+%26+Artificial+Intelligence;Machine+Learning+%26+Computer+Vision;Turning+Data+into+Intelligent+Solutions" alt="Data Science and AI" />
 
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-155579?style=for-the-badge&logo=linkedin&logoColor=CDA45E)](https://www.linkedin.com/in/asqarov1103) [![Telegram](https://img.shields.io/badge/Telegram-155579?style=for-the-badge&logo=telegram&logoColor=CDA45E)](https://t.me/asqarov1103) [![Email](https://img.shields.io/badge/Email-155579?style=for-the-badge&logo=gmail&logoColor=CDA45E)](mailto:asqarovazizbek555@gmail.com)
@@ -27,13 +27,11 @@
 
 ## 03 / AI Instruments · Texnologiyalar
 
-**Data Science & AI**
-
-![Python](https://img.shields.io/badge/Python-071825?style=for-the-badge&logo=python&logoColor=CDA45E) ![NumPy](https://img.shields.io/badge/NumPy-071825?style=for-the-badge&logo=numpy&logoColor=CDA45E) ![Pandas](https://img.shields.io/badge/Pandas-071825?style=for-the-badge&logo=pandas&logoColor=CDA45E) ![Matplotlib](https://img.shields.io/badge/Matplotlib-071825?style=for-the-badge) ![Seaborn](https://img.shields.io/badge/Seaborn-071825?style=for-the-badge) ![ONNX](https://img.shields.io/badge/ONNX-071825?style=for-the-badge&logo=onnx&logoColor=CDA45E)
-
-**Development & Engineering**
-
-![FastAPI](https://img.shields.io/badge/FastAPI-071825?style=for-the-badge&logo=fastapi&logoColor=CDA45E) ![Flutter](https://img.shields.io/badge/Flutter-071825?style=for-the-badge&logo=flutter&logoColor=CDA45E) ![MySQL](https://img.shields.io/badge/MySQL-071825?style=for-the-badge&logo=mysql&logoColor=CDA45E) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-071825?style=for-the-badge&logo=postgresql&logoColor=CDA45E) ![Docker](https://img.shields.io/badge/Docker-071825?style=for-the-badge&logo=docker&logoColor=CDA45E) ![Git](https://img.shields.io/badge/Git-071825?style=for-the-badge&logo=git&logoColor=CDA45E)
+<table align="center">
+<tr><td align="center" width="120"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="58" height="58" alt="Python" /><br/><b>Python</b></td><td align="center" width="120"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="58" height="58" alt="NumPy" /><br/><b>NumPy</b></td><td align="center" width="120"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="58" height="58" alt="Pandas" /><br/><b>Pandas</b></td><td align="center" width="120"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" width="58" height="58" alt="Matplotlib" /><br/><b>Matplotlib</b></td><td align="center" width="120"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/onnx/onnx-original.svg" width="58" height="58" alt="ONNX" /><br/><b>ONNX</b></td></tr>
+<tr><td align="center" width="120"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" width="58" height="58" alt="FastAPI" /><br/><b>FastAPI</b></td><td align="center" width="120"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" width="58" height="58" alt="Flutter" /><br/><b>Flutter</b></td><td align="center" width="120"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="58" height="58" alt="MySQL" /><br/><b>MySQL</b></td><td align="center" width="120"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="58" height="58" alt="PostgreSQL" /><br/><b>PostgreSQL</b></td><td align="center" width="120"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="58" height="58" alt="Docker" /><br/><b>Docker</b></td></tr>
+<tr><td align="center" width="120"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="58" height="58" alt="Git" /><br/><b>Git</b></td><td align="center"><b>Seaborn</b></td></tr>
+</table>
 
 ## 04 / Data Science Pipeline · Ish jarayoni
 
@@ -57,15 +55,13 @@ SQL / APIs → Pandas / NumPy → Matplotlib / Seaborn → ML → Evaluation →
 
 ## 06 / Scientific Visualization · Ilmiy grafiklar
 
-<img src="assets/data-lab.png" width="100%" alt="Synthetic 3D clusters and correlation matrix" />
-<img src="assets/loss-landscape.png" width="100%" alt="Illustrative optimization landscape" />
-<img src="assets/gradient-descent.gif" width="100%" alt="Illustrative gradient descent animation" />
+[<img src="assets/loss-landscape.png" width="100%" alt="Interactive optimization landscape preview" />](https://aziimuslim.github.io/Aziimuslim/)
 
-**EN:** Reproducible demonstrations generated with Python, NumPy and Matplotlib. Synthetic data and an illustrative mathematical loss function; not measured project performance.
+**[Open interactive 3D lab · Interaktiv 3D laboratoriya](https://aziimuslim.github.io/Aziimuslim/)**
 
-**UZ:** Python, NumPy va Matplotlib yordamida yaratilgan takrorlanadigan namuna grafiklari. Sun’iy ma’lumotlar va namunaviy matematik funksiya ishlatilgan; loyiha modelining haqiqiy natijalari emas.
+Rotate, zoom, pan and inspect values / Aylantiring, yaqinlashtiring va qiymatlarni tekshiring.
 
-[Visualization source code](scripts/generate_graphics.py)
+Synthetic objective function, not measured model performance / Namunaviy matematik funksiya, haqiqiy model natijasi emas.
 
 ## 07 / GitHub Analytics · Statistika
 
